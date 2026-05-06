@@ -67,3 +67,9 @@ app.listen(5000,
 
 //apiath gitth kiyannh puluwan samahara files walath ha folderswalath karanh ewh ganan gannh epah kiyalah(ignore)
 //ihatha de kereamath .gitignore kiyalh file ekak hadannh
+
+//onh kenekth repotry ekh dagenh wadah karannh puluwan free source ekh thamai github kiyanneh
+
+//pc ekai github ekai connect karannh cli.github.com kiyanh website ekata yanna cli.github eken meyh sidu karanu labai
+
+// local repository ekeh thiyanh tikh remote repository ekhth yawanh ekath api kiyanwah github ekhth push karanawaai kiyalh kiyanwah
